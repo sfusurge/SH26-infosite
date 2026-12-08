@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "sh26-infosite",
+  "main": ".svelte-kit/cloudflare/_worker.js",
+  "compatibility_date": "2026-10-29",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".svelte-kit/cloudflare",
+    "binding": "ASSETS"
+  },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "stormhacks.com", "custom_domain": true },
+    { "pattern": "www.stormhacks.com", "custom_domain": true },
+    { "pattern": "2026.stormhacks.com", "custom_domain": true }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
